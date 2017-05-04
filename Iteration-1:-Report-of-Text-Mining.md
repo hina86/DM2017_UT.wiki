@@ -15,7 +15,7 @@ Text messages of repositories which came from the dataset.
 
 ### What was the output?
 
-The output is an integer value, which will be assigned to the repository as score of this repo.
+The output is an integer value, which will be assigned to the repository as score of this repo. Therefore, by the end of this step, we hope to have a new dataset with three features: 1- Project name 2- Score 3-Target
 
 ### How did you do it in detail?
 
