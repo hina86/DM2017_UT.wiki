@@ -1,6 +1,6 @@
-Roles in the Project:
 
-### Hina:
+
+### Hina
 
   Text mining of commit messages
 
