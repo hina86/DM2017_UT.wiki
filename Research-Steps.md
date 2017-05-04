@@ -8,7 +8,7 @@ This research can be done in several iterations. In each iteration, we will take
 
 4.Evaluate the classifier with the F-score
 
-5. If the F-Score is not good enough, we should feed the train part with more data. Therefore, we go throw some unlabeled repositories, and try to label them based on the **commit messages, and their wikies**.
+5.If the F-Score is not good enough, we should feed the train part with more data. Therefore, we go throw some unlabeled repositories, and try to label them based on the **commit messages, and their wikies**.
 
 6.Back to 1 in order to obtain better F-score
 
