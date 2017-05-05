@@ -16,4 +16,4 @@ This research can be done in several iterations. In each iteration, we will take
 
 8.Among those repositories which identified as energy related, we can perform some clustering(Kmeans) algorithm to obtain all different aspects of energy. 
 
-![steps](https://cloud.githubusercontent.com/assets/4312244/25716617/5404f2a6-3108-11e7-9316-89309d144233.png)
+![steps](https://cloud.githubusercontent.com/assets/4312244/25744249/7204d6f6-31a1-11e7-84f5-1b69cce432f3.png)
