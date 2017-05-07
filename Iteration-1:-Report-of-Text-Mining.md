@@ -1,11 +1,10 @@
-## Text Mining Phase
-
-@Hina please explain the result of the first step you took.
+## Text Mining Phase (By Hina Anwar)
 
 
-### What was your goal?
+### What was my goal?
 
 The goal of this step is to mine frequent occurring terms in the commit messages and rank them according to their importance in the commit messages.
+
 
 ![](https://github.com/hina86/DM2017_UT/blob/master/img/Text_Mining.png)
 
@@ -20,12 +19,36 @@ The output is an integer value, which will be assigned to the rank or score of t
 2. vectorized commit messages with term frequency and scores
 3. Target
 
-### How did do it in detail?
+### How did I do it?
 
-#### Did you do data cleaning?
+Here I am giving steps of what I did in the first iteration of the Text mining step. you can see the implementation in the code file.
 
-#### What methods have you used?
+* First of all, I selected the commit msgs from the dataset and cleaned them by removing numbers and special characters.
+* Then I removed all the stopwords. because the goal here was to convert the commits into vocabulary/ separate terms so that I can count the frequency of each term.
+* so next I calculated the frequency of each term  (TF) within a commit. in our dataset on row contains one commit.
+* once the TF are calculated than I calculated the inverse document frequency (IDF). The goal here is to rank each term and rule which applies is that "Greater frequency means low rank". IDF gives us the information that how important is a term within a commit and so we give rank to each term accordingly. this sort of assign weights to the terms depending on their importance.
 
-#### How do you validate the result of each step? 
+#### What methods have I used?
 
-### What was the challenges? 
+I tried two methods for removing numbers and special characters. First, i tried something like this
+
+transform(data, payload_commit_msg=gsub("[^[:alnum:][:blank:]_./]", " ", payload_commit_msg))
+
+then I also tried the same tm_mp() function with "removeNumbers"  parameter. this function is available in the SnowballC library. As the result was same for both of the so I decided to use the SnowballC library as it was making the code much simpler. 
+
+I used the same library to remove stopwords. Corpus(VectorSource(t)) command was used to turn the commits into a vectorized format.
+
+Now that we have a clean vectorized commit we can calculate TF-IDF.
+for that i used the DocumentTermMatrix() function available in the e1071 library. and I set the weighting method to 
+ "weightTfIdf". as result of this step I got a matrix that has the rank of each term according to its importance and frequency in the commit.
+
+#### How do I validate the result of each step? 
+
+For validation, i run the code and manually check the result to see if the output is acceptable.
+
+### What were the challenges? 
+
+1. selection of method for cleaning data
+2. search of suitable method for calculating TF-IDF
+3. Understanding the concept of vectorization and term frequencies.
+
