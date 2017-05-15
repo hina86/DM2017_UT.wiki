@@ -14,4 +14,4 @@ you can find the new CSV files in the code section. Also, I am uploading the new
 
 # Word Cloud for Bigrams is as follows 
 
-
+![](https://github.com/hina86/DM2017_UT/blob/master/bigram_cloud.png)
