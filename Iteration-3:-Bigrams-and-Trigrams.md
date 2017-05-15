@@ -14,4 +14,3 @@ you can find the new CSV files in the code section. Also, I am uploading the new
 
 # Word Cloud for Bigrams is as follows 
 
-![](C:\Users\hina\Documents\Energy Aware Commits\bigram_cloud.png)
