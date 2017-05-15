@@ -8,6 +8,10 @@ I have changed the text mining strategy now as result from classification where 
 
 Similarly, I have made a CSV file for Trigrams i.e 3 words combinations.
 
-I have uploaded these files. Now let's see it the classification improves. Here i would also like to suggest that the feature selection mechanism http://scikit-learn.org/stable/modules/feature_selection.html  as mentioned here be used to further improve the classification process.
+I have uploaded these files. Now let's see it the classification improves. Here I would also like to suggest that the feature selection mechanism http://scikit-learn.org/stable/modules/feature_selection.html  as mentioned here be used to further improve the classification process.
 
-you can find the new CSV files in the code section.
+you can find the new CSV files in the code section. Also, I am uploading the new text mining code in the code section named as iteration_3_TM
+
+# Word Cloud for Bigrams is as follows 
+
+![](C:\Users\hina\Documents\Energy Aware Commits\bigram_cloud.png)
