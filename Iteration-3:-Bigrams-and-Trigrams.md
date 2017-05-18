@@ -13,5 +13,6 @@ I have uploaded these files. Now let's see it the classification improves. Here 
 you can find the new CSV files in the code section. Also, I am uploading the new text mining code in the code section named as iteration_3_TM
 
 # Word Cloud for Bigrams is as follows 
+![](https://github.com/hina86/DM2017_UT/blob/master/img/bigram_cloud.png)
 
-![](https://github.com/hina86/DM2017_UT/img/bigram_cloud.png)
+
