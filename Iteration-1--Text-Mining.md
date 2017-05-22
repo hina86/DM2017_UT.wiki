@@ -68,8 +68,7 @@ The final results were data frame containing score (calculated as row sums of TF
 
 ## How do I justify the poor output of this step?
 
-well the above density plot show the scores for energy related and non energy related commits and the data is not properly distributed 
-
+The density plot below shows the scores for energy related and non-energy related commits and the data is not properly distributed. Also, just one feature "score" is not good enough to train the classifier. Even if we pass the whole matrix containing the separate terms with frequencies the results are similar because these features are not enough.
 
 
 ![density distribution of scores](https://cloud.githubusercontent.com/assets/4312244/26299977/70030ed0-3ee5-11e7-8b5e-088b2317177f.png)
