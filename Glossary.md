@@ -1,9 +1,5 @@
 Here we explain some frequent terms in this research:
 
-### Energy Related Terms
-
-@Hina, please explain what are the terms? and how did you find them? The 7 terms which are drived from stackoverflow
-
 ### Target
 
 A Boolean feature, which shows if the repository is energy related or not. True, means energy related, and false means not energy related.
