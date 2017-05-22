@@ -33,3 +33,17 @@ you can find the new CSV files in the code section. Also, I am uploading the new
 ### What methods have we used?
 
 ### What were the challenges?
+
+### Overfit 
+
+The result of test with train data:
+![](https://cloud.githubusercontent.com/assets/4312244/26301424/e2885d4e-3ee9-11e7-9354-2ba11cbab528.png)
+
+The result of test with test data
+
+![](https://cloud.githubusercontent.com/assets/4312244/26301629/6be6867e-3eea-11e7-838a-95526db0a8b1.png)
+
+The AUC of ROC curve explains the result of each algorithm precisely.![](https://cloud.githubusercontent.com/assets/4312244/26301708/a46a585e-3eea-11e7-9cae-de8385130645.png)
+
+
+
