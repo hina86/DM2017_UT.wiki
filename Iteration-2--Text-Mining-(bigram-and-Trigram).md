@@ -17,7 +17,7 @@ you can find the new CSV files in the code section. Also, I am uploading the new
 
 In the first iteration, I did not remove the spare terms. so in this iteration, I tried to remove spare terms and the threshold value for spare terms was 0.95. this means that if a term appears in at least 5% of the commits that include that term. As we have 934 rows of data so there is this challenge of selecting the threshold...if I make the criteria too strict than a lot of words are filtered out. 
 
-## Result
+## Result- With Bigrams 
 
 The following results are obtained after feeding the CSV file containing the bigrams into the classifier. And you can see that the result has improved.
 
@@ -34,3 +34,16 @@ According to the ROC curves above the performance of linear SVM is approximately
 Word cloud extracted from the bigrams is as follows it contains the top 50 most frequently occurring bigrams
 
 ![](https://github.com/hina86/DM2017_UT/blob/master/img/bigram_cloud.png)
+
+
+## Result- With Trigrams 
+
+The following results are obtained after feeding the CSV file containing the trigrams into the classifier. And you can see that the result has not improved. instead, the classifiers are overfitting the models.
+
+![](https://github.com/hina86/DM2017_UT/blob/master/img/ite3-result-roc.png)
+
+
+![](https://github.com/hina86/DM2017_UT/blob/master/img/ite3-auc.png)
+
+
+
