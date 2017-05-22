@@ -55,3 +55,11 @@ For validation, I run the code and manually check the result to see if the outpu
 2. search of suitable method for calculating TF-IDF
 3. Understanding the concept of vectorization and term frequencies.
 
+## What is the final result of this step?
+
+
+## How do I justify the poor output of this step?
+
+![density distribution of scores](https://cloud.githubusercontent.com/assets/4312244/26299977/70030ed0-3ee5-11e7-8b5e-088b2317177f.png)
+
+
