@@ -51,12 +51,15 @@ For validation, I run the code and manually check the result to see if the outpu
 
 #### What were the challenges? 
 
-1. selection of method for cleaning data
-2. search of suitable method for calculating TF-IDF
-3. Understanding the concept of vectorization and term frequencies.
+1. the first challenge was the selection of a method for cleaning data. as I was trying to remove stopwords but even when I executed the code after day cleaning some of the stopwords were back in the data and it took some time to get the right combination and order of Tm_map() function to finally remove them.
+
+2. second challenge was to select an appropriate method for calculating frequencies and weights of the terms as there are a lot of different libraries to choose from.
+
+3. Understanding the concept of vectorization and term frequencies was also a little confusing.
 
 ## What is the final result of this step?
 
+The final results were data frame containing score (calculated as row sums of TF-IDF of all the terms for a single commit), repo_name and target values. 
 
 ## How do I justify the poor output of this step?
 
