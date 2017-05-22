@@ -32,4 +32,5 @@ According to the ROC curves above the performance of linear SVM is approximately
 # Word Cloud
 
 Word cloud extracted from the bigrams is as follows it contains the top 50 most frequently occurring bigrams
+
 ![](https://github.com/hina86/DM2017_UT/blob/master/img/bigram_cloud.png)
