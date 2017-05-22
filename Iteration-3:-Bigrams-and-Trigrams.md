@@ -15,4 +15,19 @@ you can find the new CSV files in the code section. Also, I am uploading the new
 # Word Cloud for Bigrams is as follows 
 ![](https://github.com/hina86/DM2017_UT/blob/master/img/bigram_cloud.png)
 
+### What was my goal?
 
+
+### What is the difference with the previous step?
+
+
+### What was the input?
+
+### What is the expected output?
+
+
+### How did we do it?
+
+### What methods have we used?
+
+### What were the challenges?
