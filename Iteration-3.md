@@ -1,3 +1,5 @@
+# Bigrams and Trigrams
+
 I have changed the text mining strategy now as result from classification where not good. Now I am making bigrams and trigrams of from the text.
 
 * First, I convert the text into tokens and clean it from all numbers, punctuations and special characters. 
