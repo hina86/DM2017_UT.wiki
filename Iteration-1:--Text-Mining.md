@@ -1,7 +1,3 @@
-## Text Mining Phase (By Hina Anwar)
-
-
-
 ### What was my goal?
 
 The goal of this step is to assign a score to each repository based on the average occurrence of energy-related terms in all the commit text messages.
