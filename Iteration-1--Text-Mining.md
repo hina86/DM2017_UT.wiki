@@ -65,4 +65,4 @@ The final results were data frame containing score (calculated as row sums of TF
 
 ![density distribution of scores](https://cloud.githubusercontent.com/assets/4312244/26299977/70030ed0-3ee5-11e7-8b5e-088b2317177f.png)
 
-
+well the above density plot show the scores for energy related and non energy related commits and the data is not properly distributed 
