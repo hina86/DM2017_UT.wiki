@@ -19,20 +19,6 @@ For this project, we are extracting train data from the results of  paper “Min
 * RStudio- 
 * Microsoft office Excel
 
-### Analysis methods
+### Process
 
-The steps to obtain the binary classifier are as below
-
-* Data extraction and preprocessing
-* Vectorization of commits and mining (term frequency-inverse document frequency (TF-IDF, sparsity, rank, etc.).
-* Split the Training data into 80-20 sets
-* Train 4 different classifiers (SVM, Naive Bayes, logistic Regression, random forest). K-Fold cross validation will be used for evaluation of classifier on the training set to prevent over and under fitting.
-* To calculate ROC, precision, recall, f-score of these classifiers with the test data (labeled data)  to see which one performs better. 
-* Based on performance measures (f-score) calculated we make an ensemble of classifiers.
-* Prediction with the unlabeled data.
-
-![](https://cloud.githubusercontent.com/assets/4312244/25744249/7204d6f6-31a1-11e7-84f5-1b69cce432f3.png)
-
-### Expected Result
-
-At the end of this project, we expect that the classifier is able to identify a given repository as energy related or unrelated based on its commit messages. And use the classifier to label new data.
+![](https://github.com/hina86/DM2017_UT/blob/master/img/process.png)
