@@ -11,7 +11,7 @@ Nowadays, the attraction to the energy-aware software projects has been increasi
 
 ### Dataset
 
-For this project, we are extracting train data from the results of  paper “Mining Energy- Aware Commits” and for unlabeled test data we are extracting  the Github data from Githubarchive.org 
+For this project, we are extracting train data from the results of paper “Mining Energy- Aware Commits”.
 
 ### Tools
 
