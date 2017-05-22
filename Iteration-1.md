@@ -17,6 +17,11 @@ The output is an integer value, which will be assigned to the rank or score of t
 2. vectorized commit messages with term frequency and scores
 3. Boolean Target
 
+![iteration 1- dataset](https://cloud.githubusercontent.com/assets/4312244/26299319/1c6287d0-3ee3-11e7-807a-65183ce6e444.png)
+
+
+4. A trained classifier based on the dataset
+
 ### How did I do it?
 
 Here I am giving steps of what I did in the first iteration of the Text mining step. you can see the implementation in the code file.
