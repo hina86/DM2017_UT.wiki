@@ -46,6 +46,7 @@ Results with Test dataset:
 
 ![](https://github.com/hina86/DM2017_UT/blob/master/img/ite3-result-roc.png)
 
+The AUC of ROC curve explains the result of each algorithm precisely.
 
 ![](https://github.com/hina86/DM2017_UT/blob/master/img/ite3-auc.png)
 
