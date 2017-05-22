@@ -1,6 +1,7 @@
 ## Text Mining Phase (By Hina Anwar)
 
 
+
 ### What was my goal?
 
 The goal of this step is to mine frequent occurring terms in the commit messages and rank them according to their importance in the commit messages.
