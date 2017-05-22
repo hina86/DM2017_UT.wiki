@@ -13,15 +13,15 @@ I have changed the text mining strategy now as the result of classification were
 
 you can find the new CSV files in the code section. Also, I am uploading the new text mining code in the code section named as iteration_3_TM
 
-# sparse Terms
+## sparse Terms
 
 In the first iteration, I did not remove the spare terms. so in this iteration, I tried to remove spare terms and the threshold value for spare terms was 0.95. this means that if a term appears in at least 5% of the commits that include that term. As we have 934 rows of data so there is this challenge of selecting the threshold...if I make the criteria too strict than a lot of words are filtered out. 
 
 ## Result
 
+The following results are obtained after feeding the CSV file containing the bigrams into the classifier. And you can see that the result has improved.
 
 ![](https://cloud.githubusercontent.com/assets/4312244/26300948/4f743092-3ee8-11e7-9a0a-5e2530899709.png)
-
 
 The AUC result gives us more precise answer over the performance of each algorithm.
 
