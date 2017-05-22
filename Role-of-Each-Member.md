@@ -5,15 +5,11 @@
 * Text mining of commit messages
 * Write report
 * Work on poster
+* Manage the team
 
-### Salman
+### Salman and Behzad
  
-* Define steps and usage of project
 * Train the classifier
-* Write report
-
-### Behzad
-
 * Test the classifier
 * Write report
 * Work on poster
