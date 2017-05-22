@@ -8,5 +8,21 @@ initial score = sum of ranks for all the terms of a single commit
 
 Score= sum of all initial scores for a repository / No. of commits for that repository.
 
+### What was my goal?
+
+
+### What is the difference with the previous step?
+
+
+### What was the input?
+
+### What is the expected output?
+
+
+### How did we do it?
+
+### What methods have we used?
+
+### What were the challenges?
  
 
