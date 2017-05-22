@@ -27,5 +27,5 @@ The AUC result gives us more precise answer over the performance of each algorit
 
 ![AUC](https://cloud.githubusercontent.com/assets/4312244/26301107/cb2cc7e4-3ee8-11e7-8f83-2bc7b30a2258.png)
 
-
+According to the ROC curves above the performance of linear SVM is approximately 0.93 and the average performance over all the classifiers is 0.70.
 
