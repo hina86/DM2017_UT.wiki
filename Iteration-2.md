@@ -25,4 +25,15 @@ Score= sum of all initial scores for a repository / No. of commits for that repo
 
 ### What were the challenges?
  
+## Result
+
+
+
+
+![](https://cloud.githubusercontent.com/assets/4312244/26300948/4f743092-3ee8-11e7-9a0a-5e2530899709.png)
+
+
+The AUC result gives us more precise answer over the performance of each algorithm.![AUC](https://cloud.githubusercontent.com/assets/4312244/26301107/cb2cc7e4-3ee8-11e7-8f83-2bc7b30a2258.png)
+
+
 
