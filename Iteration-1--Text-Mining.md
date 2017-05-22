@@ -57,12 +57,21 @@ For validation, I run the code and manually check the result to see if the outpu
 
 3. Understanding the concept of vectorization and term frequencies was also a little confusing.
 
+
+
 ## What is the final result of this step?
 
 The final results were data frame containing score (calculated as row sums of TF-IDF of all the terms for a single commit), repo_name and target values. 
 
+![ROC curve for classifier ](https://cloud.githubusercontent.com/assets/4312244/26300484/e34d8ec8-3ee6-11e7-819c-875683c64454.png)
+
+
 ## How do I justify the poor output of this step?
+
+well the above density plot show the scores for energy related and non energy related commits and the data is not properly distributed 
+
+
 
 ![density distribution of scores](https://cloud.githubusercontent.com/assets/4312244/26299977/70030ed0-3ee5-11e7-8b5e-088b2317177f.png)
 
-well the above density plot show the scores for energy related and non energy related commits and the data is not properly distributed 
+
