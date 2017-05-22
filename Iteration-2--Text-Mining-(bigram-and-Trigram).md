@@ -38,7 +38,11 @@ Word cloud extracted from the bigrams is as follows it contains the top 50 most 
 
 ## Result- With Trigrams 
 
-The following results are obtained after feeding the CSV file containing the trigrams into the classifier. And you can see that the result has not improved. instead, the classifiers are overfitting the models.
+The following results are obtained after feeding the CSV file containing the trigrams into the classifier. And you can see that the result has not improved. instead, the classifiers are overfitting the models as shown by the AUC of the train datasets.
+
+![](https://github.com/hina86/DM2017_UT/blob/master/img/ite3-test%20with%20train%20data.png)
+
+Results with Test dataset:
 
 ![](https://github.com/hina86/DM2017_UT/blob/master/img/ite3-result-roc.png)
 
